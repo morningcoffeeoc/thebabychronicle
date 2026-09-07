@@ -5,14 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Baby Chronicle</title>
     <style>
-        @font-face {
-            font-family: 'Norelia Daily Sans';
-            src: url('assets/NoreliaDailySans.ttf') format('truetype');
-            font-weight: normal;
-            font-style: normal;
-            font-display: swap;
-        }
-
         :root {
             --primary: #FFFFC5;   /* pale yellow */
             --secondary: #FFFDF2; /* cream */
@@ -20,6 +12,7 @@
             --ink-soft: #4B4A42;
             --hairline: #E9E4C9;
             --white: #FFFFFF;
+            --font-heading: 'Charter', 'Bitstream Charter', 'Georgia', serif;
         }
 
         * { box-sizing: border-box; }
@@ -52,7 +45,7 @@
         }
 
         .logo {
-            font-family: 'Norelia Daily Sans', cursive;
+            font-family: var(--font-heading);
             font-size: 2.1em;
             letter-spacing: 0.5px;
             color: var(--ink);
@@ -89,7 +82,7 @@
         }
 
         .hero h1 {
-            font-family: 'Norelia Daily Sans', cursive;
+            font-family: var(--font-heading);
             font-weight: normal;
             font-size: 3.4em;
             line-height: 1.12;
@@ -186,13 +179,13 @@
             align-self: end;
         }
 
-        /* ---------- How it works ---------- */
+        /* ---------- Section Base ---------- */
         .section {
             padding: 88px 0;
         }
 
         .section-heading {
-            font-family: 'Norelia Daily Sans', cursive;
+            font-family: var(--font-heading);
             font-size: 2.4em;
             text-align: center;
             margin: 0 0 12px;
@@ -205,6 +198,7 @@
             margin: 0 auto 56px;
         }
 
+        /* ---------- How it works ---------- */
         .steps {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -218,7 +212,7 @@
         }
 
         .step .num {
-            font-family: 'Norelia Daily Sans', cursive;
+            font-family: var(--font-heading);
             font-size: 1.6em;
             color: var(--ink-soft);
             display: block;
@@ -284,7 +278,7 @@
         }
 
         .price-card .amount {
-            font-family: 'Norelia Daily Sans', cursive;
+            font-family: var(--font-heading);
             font-size: 2.5em;
             margin-bottom: 4px;
         }
@@ -313,12 +307,42 @@
             color: #4B4A32;
         }
 
+        /* ---------- Our Story ---------- */
+        .story-body {
+            max-width: 680px;
+            margin: 0 auto;
+            color: var(--ink);
+            font-size: 1.05em;
+            line-height: 1.8;
+        }
+
+        .story-body p {
+            margin-bottom: 24px;
+        }
+
+        .story-body blockquote {
+            margin: 28px 0;
+            padding-left: 20px;
+            border-left: 3px solid var(--ink);
+            font-style: italic;
+            font-size: 1.15em;
+            color: var(--ink-soft);
+        }
+
+        .story-body .tagline {
+            font-family: var(--font-heading);
+            font-size: 1.3em;
+            margin-top: 32px;
+            color: var(--ink);
+        }
+
         /* ---------- Footer ---------- */
         footer {
             padding: 48px 0 60px;
             text-align: center;
             font-size: 0.82em;
             color: var(--ink-soft);
+            border-top: 1px solid var(--hairline);
         }
 
         @media (max-width: 720px) {
@@ -340,6 +364,7 @@
             <div class="nav-links">
                 <a href="#how-it-works">How It Works</a>
                 <a href="#pricing">Pricing</a>
+                <a href="#our-story">Our Story</a>
             </div>
         </nav>
     </header>
@@ -415,6 +440,35 @@
             </div>
 
             <p class="pricing-note">Both plans include weekly text prompts to capture your baby's memories and photos, plus a personalized baby book — shared with you on your baby's first birthday.</p>
+        </div>
+    </section>
+
+    <section class="section" id="our-story">
+        <div class="wrap">
+            <h2 class="section-heading">Our Story</h2>
+            <div class="story-body">
+                <p>When my wife was eight and a half months pregnant, I sat on our front porch with my father-in-law and asked for parenting advice. I expected something practical like sleep training, the importance of going outside, how to survive on four hours of sleep. Instead, he said something I wasn't expecting:</p>
+                
+                <blockquote>"Make time to sit down and write in your baby book over the first year."</blockquote>
+                
+                <p>That's it? A baby book. How hard could that be?</p>
+                
+                <p>Then our daughter arrived, and I found out exactly how hard that could be.</p>
+                
+                <p>By the time our baby was two months old, the memories from month one had already started to blur. The exact feeling I had when she first gripped my finger in the hospital, or went for our first walk in the neighborhood, or smiled at me for the first time. These were the things I most wanted to remember, and they were already slipping away in the fog of feedings, diaper changes, and no sleep.</p>
+                
+                <p>Every couple of weeks, we'd remember that we needed to write in our baby book — and after reminding ourselves each day for a week, after we'd finally gotten her down for the night, we'd sit at the kitchen table with the book open, pen in hand, trying to remember what had happened the last month. But our eyes wouldn't stay open. Our brains wouldn't cooperate. The book that was supposed to capture our favorite year of our lives kept staying blank. Not because we didn't care, but because we were exhausted parents trying to do one more thing at the end of an already long day.</p>
+                
+                <p>That's when it hit me: the problem was never our commitment. It was the timing. We were trying to document memories after the moment had already passed, when we had the least energy and the least mental bandwidth to do it justice.</p>
+                
+                <p>What if, instead, we captured those memories in the moment. Right when they happened, while they were still vivid? What if it took thirty seconds instead of thirty minutes? What if all we had to do was reply to a text?</p>
+                
+                <p>That question became The Baby Chronicle.</p>
+                
+                <p>We built it to text parents a few times a week — a simple prompt, an easy question, a nudge to snap a photo — throughout their baby's entire first year. No apps to open, no blank pages to stare at, no pressure to write something profound at 11PM. Just quick, honest moments, captured when they're fresh. We collect them, hold onto them, and on your baby's first birthday, we turn them into a beautifully printed memory book (photos and all) ready to be read for the rest of your lives.</p>
+                
+                <p class="tagline">That's The Baby Chronicle. Frictionless. In the moment. Done for you.</p>
+            </div>
         </div>
     </section>
 
