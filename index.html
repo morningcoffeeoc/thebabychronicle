@@ -379,7 +379,22 @@
                     <input type="text" name="parent_name" placeholder="Parent's name" required>
                     <input type="text" name="baby_name" placeholder="Baby's name" required>
                     <input type="tel" name="phone" placeholder="Phone number" pattern="[0-9]{10}" required>
-                    <button type="submit">Get Started</button>
+                    
+<div class="sms-consent-group" id="sms-consent-group">
+  <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;">
+    <input type="checkbox" id="sms-opt-in" name="sms_opt_in" value="yes">
+    <span>
+      <strong>Optional SMS Memory Prompts:</strong> I agree to receive recurring automated SMS memory prompts and updates from The Baby Chronicle at the phone number provided. Consent is optional and not a condition of purchase or service. Message frequency varies (1&ndash;3 msgs/week). Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.
+    </span>
+  </label>
+  <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;margin-top:10px;">
+    <input type="checkbox" id="legal-terms" name="legal_terms" value="yes" required>
+    <span>
+      I agree to the <a href="https://docs.google.com/document/d/1_M_Ucho06wlEQBTwWvavJL9FRhP2AMmHhV1MNRqOOk4/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Terms of Service</a> and <a href="https://docs.google.com/document/d/1zpPdfFWJ7z_C1sp_eZcMce_c89sSUQ6C03RiFaXoFtE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
+    </span>
+  </label>
+</div>
+<button type="submit">Get Started</button>
                 </div>
                 <div class="consent">
                     <input type="checkbox" required>
